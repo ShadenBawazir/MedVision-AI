@@ -133,6 +133,7 @@ This task focuses on segmenting brain tumor regions from multi-modal MRI scans u
 - **Layal Alsulaimani** — [GitHub Profile](https://github.com/layalbs)
 
 ---
+**Supervised by: Dr. Anas Al-Tirawi**
 
 ## Disclaimer
 
