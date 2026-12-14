@@ -1,99 +1,128 @@
 # MedVision AI
 ### Deep Learning for Medical Image Analysis
 
-MedVision AI is a medical image analysis project that explores the use of deep learning techniques in two computer vision tasks: **skin lesion classification** and **brain tumor segmentation**.
+MedVision AI is an academic computer vision project that explores deep learning applications in medical image analysis through two main tasks: **Skin Lesion Classification** and **Brain Tumor Segmentation**.
 
-The project aims to demonstrate how deep learning models can analyze medical images, recognize visual patterns, and support medical image assessment through automated image classification and segmentation.
+The project demonstrates how deep learning models can analyze medical images, identify visual patterns, and perform automated classification and segmentation.
+
+---
 
 ## Project Objectives
 
 - Classify skin lesion images into seven diagnostic categories.
 - Segment brain tumor regions from multi-modal MRI scans.
-- Explore the application of Convolutional Neural Networks (CNNs) in medical imaging.
-- Evaluate model performance using appropriate classification and segmentation metrics.
+- Apply deep learning architectures to medical image analysis.
+- Evaluate model performance using classification and segmentation metrics.
 
-## Implemented Tasks
+---
 
-### 1. Skin Lesion Classification
+# 1. Skin Lesion Classification
 
-This task uses the HAM10000 dataset to classify dermatoscopic images into seven skin lesion categories.
+This task focuses on classifying dermatoscopic images into seven skin lesion categories using the HAM10000 dataset.
 
-**Dataset:** HAM10000 – Human Against Machine with 10000 training images.
+**Dataset:** HAM10000  
+**Model:** EfficientNetB0 with Transfer Learning and Fine-Tuning.
 
-**Model:** EfficientNetB0 with transfer learning and fine-tuning.
+### Dataset Samples
 
-**Classes:**
-- Actinic Keratoses and Intraepithelial Carcinoma (AKIEC)
-- Basal Cell Carcinoma (BCC)
-- Benign Keratosis-like Lesions (BKL)
-- Dermatofibroma (DF)
-- Melanoma (MEL)
-- Melanocytic Nevi (NV)
-- Vascular Lesions (VASC)
+![Skin Lesion Dataset Samples](Screenshots/Skin_Lesion_Dataset_Samples.png)
 
-**Evaluation Results:**
-- Test Accuracy: 71.80%
-- Macro F1-Score: 0.5323
-- Weighted F1-Score: 0.7420
-- Macro ROC-AUC: 0.9195
+### Image Preprocessing
 
-### 2. Brain Tumor Segmentation
+![Skin Lesion Image Preprocessing](Screenshots/Skin_Lesion_Image_Preprocessing.png)
 
-This task focuses on segmenting brain tumor regions using multi-modal MRI scans from the Medical Segmentation Decathlon dataset.
+### ROC Curves
 
-**Dataset:** MSD Task01_BrainTumour.
+![Skin Lesion ROC Curves](Screenshots/Skin_Lesion_ROC_Curves.png)
 
-**Model:** 2D U-Net.
+### Confusion Matrix
 
-**Input:** Four MRI modalities (FLAIR, T1w, T1gd, and T2w).
+![Skin Lesion Confusion Matrix](Screenshots/Skin_Lesion_Confusion_Matrix.png)
 
-**Segmentation Classes:**
-- Background
-- Edema
-- Non-enhancing Tumor
-- Enhancing Tumor
+### Classification Results
 
-**Evaluation Results:**
-- Mean Foreground Dice Score: 0.7812
-- Edema Dice: 0.8181
-- Non-enhancing Tumor Dice: 0.6632
-- Enhancing Tumor Dice: 0.8621
+| Metric | Result |
+|---|---:|
+| Test Accuracy | 71.80% |
+| Macro F1-Score | 0.5323 |
+| Weighted F1-Score | 0.7420 |
+| Macro ROC-AUC | 0.9195 |
 
-The reported Dice scores were obtained from the validation set.
+### Classification Categories
+
+- AKIEC – Actinic Keratoses and Intraepithelial Carcinoma
+- BCC – Basal Cell Carcinoma
+- BKL – Benign Keratosis-like Lesions
+- DF – Dermatofibroma
+- MEL – Melanoma
+- NV – Melanocytic Nevi
+- VASC – Vascular Lesions
+
+---
+
+# 2. Brain Tumor Segmentation
+
+This task focuses on segmenting brain tumor regions from multi-modal MRI scans using the Medical Segmentation Decathlon dataset.
+
+**Dataset:** MSD Task01_BrainTumour  
+**Model:** 2D U-Net  
+**Input Modalities:** FLAIR, T1w, T1gd, and T2w.
+
+### Segmentation Prediction
+
+![Brain Tumor Segmentation Prediction](Screenshots/Brain_Tumor_Segmentation_Prediction.png)
+
+### MRI and Ground Truth Comparison
+
+![Brain Tumor MRI Ground Truth Comparison](Screenshots/Brain_Tumor_MRI_GroundTruth_Comparison.png)
+
+### Segmentation Results
+
+| Class | Validation Dice Score |
+|---|---:|
+| Edema | 0.8181 |
+| Non-enhancing Tumor | 0.6632 |
+| Enhancing Tumor | 0.8621 |
+| **Mean Foreground Dice** | **0.7812** |
+
+*Note: Segmentation scores are reported on the validation set.*
+
+---
 
 ## Datasets
 
-The project uses the following publicly available datasets:
-
-**HAM10000 – Skin Lesion Classification**
+### HAM10000 – Skin Lesion Classification
 - [Kaggle Dataset](https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000)
-- [Harvard Dataverse – Original Dataset](https://doi.org/10.7910/DVN/DBW86T)
+- [Harvard Dataverse](https://doi.org/10.7910/DVN/DBW86T)
 
-**Medical Segmentation Decathlon – Brain Tumor**
+### Medical Segmentation Decathlon – Brain Tumor
 - [Official Website](https://medicaldecathlon.com/)
 - [Dataset Download](https://medicaldecathlon.com/dataaws/)
+
+---
 
 ## Technologies and Tools
 
 - Python
 - TensorFlow / Keras
 - EfficientNetB0
-- Convolutional Neural Networks (CNNs)
 - U-Net Architecture
-- NumPy
-- Pandas
+- Convolutional Neural Networks (CNNs)
+- NumPy and Pandas
 - Matplotlib
 - Scikit-learn
 - Google Colab
 - Jupyter Notebook
+
+---
 
 ## Project Structure
 
 ```text
 MedVision-AI/
 │
-├── MedVision_AI_Final_Cleaned.ipynb
 ├── README.md
+├── MedVision_AI_Final_Cleaned.ipynb
 │
 └── Screenshots/
     ├── Brain_Tumor_Segmentation_Prediction.png
@@ -104,11 +133,15 @@ MedVision-AI/
     └── Skin_Lesion_Confusion_Matrix.png
 ```
 
+---
+
 ## Team Members
 
-- **Shaden Ahmed Bawazir** — [GitHub](https://github.com/ShadenBawazir)
-- **Layal Alsulaimani** — [GitHub](https://github.com/layalbs)
+- **Shaden Bawazir** — [GitHub Profile](https://github.com/ShadenBawazir)
+- **Layal Alsulaimani** — [GitHub Profile](https://github.com/layalbs)
+
+---
 
 ## Disclaimer
 
-MedVision AI is an academic project developed for educational and research purposes. It is not intended to replace professional medical judgment, clinical diagnosis, or medical examination.
+This project was developed for academic and educational purposes. It is a research prototype and is not intended to replace professional medical judgment, clinical diagnosis, or medical examination.
