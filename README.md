@@ -1,4 +1,4 @@
-# MedVision AI
+[# MedVision AI
 ### Deep Learning for Medical Image Analysis
 
 MedVision AI is an academic Computer Vision project that explores the application of Deep Learning in medical image analysis through two main tasks: **Skin Lesion Classification** and **Brain Tumor Segmentation**.
@@ -138,3 +138,4 @@ This task focuses on segmenting brain tumor regions from multi-modal MRI scans u
 ## Disclaimer
 
 This project was developed for academic and educational purposes. It is a research prototype and is not intended to replace professional medical judgment, clinical diagnosis, or medical examination.
+](https://github.com/ShadenBawazir/MedVision-AI/blob/main/README.md)
