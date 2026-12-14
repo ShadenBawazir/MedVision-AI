@@ -1,7 +1,7 @@
 # MedVision AI
 ### Deep Learning for Medical Image Analysis
 
-MedVision AI is an academic computer vision project that explores deep learning applications in medical image analysis through two main tasks: **Skin Lesion Classification** and **Brain Tumor Segmentation**.
+MedVision AI is an academic Computer Vision project that explores the application of Deep Learning in medical image analysis through two main tasks: **Skin Lesion Classification** and **Brain Tumor Segmentation**.
 
 The project demonstrates how deep learning models can analyze medical images, identify visual patterns, and perform automated classification and segmentation.
 
@@ -12,7 +12,7 @@ The project demonstrates how deep learning models can analyze medical images, id
 - Classify skin lesion images into seven diagnostic categories.
 - Segment brain tumor regions from multi-modal MRI scans.
 - Apply deep learning architectures to medical image analysis.
-- Evaluate model performance using classification and segmentation metrics.
+- Evaluate model performance using appropriate classification and segmentation metrics.
 
 ---
 
@@ -25,19 +25,19 @@ This task focuses on classifying dermatoscopic images into seven skin lesion cat
 
 ### Dataset Samples
 
-![Skin Lesion Dataset Samples](Screenshots/Skin_Lesion_Dataset_Samples.png)
+![Skin Lesion Dataset Samples](Skin_Lesion_Dataset_Samples.png)
 
 ### Image Preprocessing
 
-![Skin Lesion Image Preprocessing](Screenshots/Skin_Lesion_Image_Preprocessing.png)
+![Skin Lesion Image Preprocessing](Skin_Lesion_Image_Preprocessing.png)
 
 ### ROC Curves
 
-![Skin Lesion ROC Curves](Screenshots/Skin_Lesion_ROC_Curves.png)
+![Skin Lesion ROC Curves](Skin_Lesion_ROC_Curves.png)
 
 ### Confusion Matrix
 
-![Skin Lesion Confusion Matrix](Screenshots/Skin_Lesion_Confusion_Matrix.png)
+![Skin Lesion Confusion Matrix](Skin_Lesion_Confusion_Matrix.png)
 
 ### Classification Results
 
@@ -70,11 +70,11 @@ This task focuses on segmenting brain tumor regions from multi-modal MRI scans u
 
 ### Segmentation Prediction
 
-![Brain Tumor Segmentation Prediction](Screenshots/Brain_Tumor_Segmentation_Prediction.png)
+![Brain Tumor Segmentation Prediction](Brain_Tumor_Segmentation_Prediction.png)
 
 ### MRI and Ground Truth Comparison
 
-![Brain Tumor MRI Ground Truth Comparison](Screenshots/Brain_Tumor_MRI_GroundTruth_Comparison.png)
+![Brain Tumor MRI Ground Truth Comparison](Brain_Tumor_MRI_GroundTruth_Comparison.png)
 
 ### Segmentation Results
 
@@ -92,10 +92,12 @@ This task focuses on segmenting brain tumor regions from multi-modal MRI scans u
 ## Datasets
 
 ### HAM10000 – Skin Lesion Classification
+
 - [Kaggle Dataset](https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000)
 - [Harvard Dataverse](https://doi.org/10.7910/DVN/DBW86T)
 
 ### Medical Segmentation Decathlon – Brain Tumor
+
 - [Official Website](https://medicaldecathlon.com/)
 - [Dataset Download](https://medicaldecathlon.com/dataaws/)
 
@@ -116,22 +118,12 @@ This task focuses on segmenting brain tumor regions from multi-modal MRI scans u
 
 ---
 
-## Project Structure
+## Repository Contents
 
-```text
-MedVision-AI/
-│
-├── README.md
-├── MedVision_AI_Final_Cleaned.ipynb
-│
-└── Screenshots/
-    ├── Brain_Tumor_Segmentation_Prediction.png
-    ├── Brain_Tumor_MRI_GroundTruth_Comparison.png
-    ├── Skin_Lesion_Dataset_Samples.png
-    ├── Skin_Lesion_Image_Preprocessing.png
-    ├── Skin_Lesion_ROC_Curves.png
-    └── Skin_Lesion_Confusion_Matrix.png
-```
+- `MedVision_AI_Final_Cleaned (1).ipynb` – Complete project implementation.
+- Skin lesion classification visualizations.
+- Brain tumor segmentation visualizations.
+- Model evaluation results.
 
 ---
 
